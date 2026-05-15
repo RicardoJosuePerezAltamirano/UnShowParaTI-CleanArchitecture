@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/ApplicationBusinessRules/">
+    <Project Path="CleanArchitecture.Customers/CleanArchitecture.Customers.csproj" />
+  </Folder>
+  <Folder Name="/EnterpriseBusinessRules/">
+    <Project Path="CleanArchitecture.Abstractions/CleanArchitecture.Abstractions.csproj" />
+    <Project Path="CleanArchitecture.Entities/CleanArchitecture.Entities.csproj" />
+  </Folder>
+  <Folder Name="/FrameworksAndDrivers/">
+    <Project Path="CleanArchitecture.Web/CleanArchitecture.Web.csproj" />
+  </Folder>
+  <Folder Name="/InterfacesAdapters/">
+    <Project Path="CleanArchitecture.Repository/CleanArchitecture.Repository.csproj" />
+  </Folder>
+</Solution>
