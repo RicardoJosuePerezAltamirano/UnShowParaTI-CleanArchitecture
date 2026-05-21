@@ -4,12 +4,16 @@
   </Folder>
   <Folder Name="/EnterpriseBusinessRules/">
     <Project Path="CleanArchitecture.Abstractions/CleanArchitecture.Abstractions.csproj" />
+    <Project Path="CleanArchitecture.DTO/CleanArchitecture.DTO.csproj" Id="8bcb4e92-8513-45e4-ac7e-09fd56ffc420" />
     <Project Path="CleanArchitecture.Entities/CleanArchitecture.Entities.csproj" />
+    <Project Path="CleanArchitecture.IoC/CleanArchitecture.IoC.csproj" Id="5e4618d3-ffa0-410e-93f9-4f03aa0e154e" />
   </Folder>
   <Folder Name="/FrameworksAndDrivers/">
+    <Project Path="CleanArchitecture.API/CleanArchitecture.API.csproj" Id="2534ddbd-5779-4f13-be04-8f5df1f33240" />
     <Project Path="CleanArchitecture.Web/CleanArchitecture.Web.csproj" />
   </Folder>
   <Folder Name="/InterfacesAdapters/">
+    <Project Path="CleanArchitecture.Repository.ReadOnly/CleanArchitecture.Repository.ReadOnly.csproj" Id="e0f2eb47-d228-49d9-9760-716195b4cac1" />
     <Project Path="CleanArchitecture.Repository/CleanArchitecture.Repository.csproj" />
   </Folder>
 </Solution>
